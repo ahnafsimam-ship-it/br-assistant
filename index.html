@@ -1,13 +1,95 @@
 <!doctype html>
 <html lang="bn">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#047857" />
-<link rel="icon" href="./icon-192.png" />
-<title>Birth Registration Assistant</title>
-  <script type="module" crossorigin src="./index-DJucw-0-.js"></script>
-  <link rel="stylesheet" crossorigin href="./index-CoYADAVS.css">
-<link rel="manifest" href="./manifest.webmanifest"></head>
-<body><div id="root"></div></body>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b17">
+  <title>জন্ম নিবন্ধন সহায়ক — Premium Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="হোম">
+        <div class="brand-mark">জ</div>
+        <div><strong>জন্ম নিবন্ধন সহায়ক</strong><small>আপনার ব্যক্তিগত ডিজিটাল সহকারী</small></div>
+      </a>
+      <div class="top-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="থিম পরিবর্তন" title="থিম পরিবর্তন">☼</button>
+        <button class="lang-btn" id="langToggle">বাংলা <span>⌄</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <div class="welcome-copy">
+          <span class="eyebrow"><i></i> আপনার সেবায় সবসময়</span>
+          <h1>স্বাগতম!</h1>
+          <p>জন্ম নিবন্ধন সংক্রান্ত প্রয়োজনীয় সব সহায়তা এখন এক জায়গায়।</p>
+          <div class="welcome-meta"><span>▣ <b id="recordCount">০</b>টি সংরক্ষিত রেকর্ড</span><span class="meta-dot">•</span><span>নিরাপদ ব্যক্তিগত সংরক্ষণ</span></div>
+        </div>
+        <div class="welcome-art" aria-hidden="true"><div class="art-ring"></div><div class="art-doc">▤<b>✓</b></div><div class="art-spark">✦</div></div>
+      </section>
+
+      <section class="search-wrap">
+        <div class="section-heading"><div><span class="eyebrow">দ্রুত খুঁজুন</span><h2>আপনার রেকর্ড খুঁজুন</h2></div><span class="shortcut">⌕</span></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="নাম বা জন্ম নিবন্ধন নম্বর লিখুন..." autocomplete="off"><kbd>Enter</kbd></label>
+        <p class="search-hint" id="searchHint">এখানে শুধু এই ডেমোতে থাকা নমুনা রেকর্ড খোঁজা যাবে।</p>
+      </section>
+
+      <section class="services-section">
+        <div class="section-heading"><div><span class="eyebrow">এক জায়গায় প্রয়োজনীয় সেবা</span><h2>প্রয়োজনীয় সেবাসমূহ</h2></div><span class="all-services">৮টি সেবা</span></div>
+        <div class="service-grid" id="serviceGrid">
+          <button class="service-card featured" data-title="নতুন ব্যক্তিগত রেকর্ড" data-desc="নিজের বা পরিবারের সদস্যের তথ্য ব্যক্তিগতভাবে সংরক্ষণ করুন।">
+            <span class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span class="service-title">নতুন ব্যক্তিগত রেকর্ড</span><small>তথ্য যোগ ও সংরক্ষণ</small><span class="card-arrow">↗</span>
+          </button>
+          <button class="service-card" data-title="সংরক্ষিত রেকর্ডসমূহ" data-desc="আগে সংরক্ষণ করা তথ্য দেখুন, খুঁজুন ও সম্পাদনা করুন।">
+            <span class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H10l2 2h6.5A2.5 2.5 0 0 1 21 9.5v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/><path d="M3 10h18"/></svg></span><span class="service-title">সংরক্ষিত রেকর্ডসমূহ</span><small>দেখুন ও ব্যবস্থাপনা করুন</small><span class="card-arrow">↗</span>
+          </button>
+          <button class="service-card" data-title="জন্ম নিবন্ধন যাচাই" data-desc="সরকারি BDRIS পোর্টালে গিয়ে নিবন্ধনের তথ্য যাচাই করুন।">
+            <span class="service-icon"><svg viewBox="0 0 24 24"><path d="m9 12 2 2 4-4"/><path d="M12 3 4.5 6v5.5c0 4.5 3.2 7.7 7.5 9.5 4.3-1.8 7.5-5 7.5-9.5V6z"/></svg></span><span class="service-title">জন্ম নিবন্ধন যাচাই</span><small>সরকারি পোর্টালে যাচাই</small><span class="card-arrow">↗</span>
+          </button>
+          <button class="service-card" data-title="হারানো সনদ পুনঃসংগ্রহ" data-desc="হারানো জন্ম নিবন্ধন সনদ পুনরায় সংগ্রহের ধাপ ও নির্দেশনা।">
+            <span class="service-icon"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 5 5M9 9c.4-1.5 3.5-1.8 3.5.3 0 1.3-1.5 1.5-1.5 3"/></svg></span><span class="service-title">হারানো সনদ পুনঃসংগ্রহ</span><small>প্রয়োজনীয় নির্দেশনা</small><span class="card-arrow">↗</span>
+          </button>
+          <button class="service-card" data-title="তথ্য সংশোধন সহায়তা" data-desc="নাম, জন্মতারিখ বা পিতা-মাতার তথ্য সংশোধনের প্রস্তুতি নিন।">
+            <span class="service-icon"><svg viewBox="0 0 24 24"><path d="m4 16.5-.8 4.3 4.3-.8L19 8.5 15.5 5zM13.8 6.7l3.5 3.5"/></svg></span><span class="service-title">তথ্য সংশোধন সহায়তা</span><small>সংশোধনের ধাপ জানুন</small><span class="card-arrow">↗</span>
+          </button>
+          <button class="service-card" data-title="PDF ও ডকুমেন্ট টুলস" data-desc="ডকুমেন্ট প্রিন্ট বা সংরক্ষণের জন্য প্রয়োজনীয় টুলস।">
+            <span class="service-icon"><svg viewBox="0 0 24 24"><path d="M6 2.8h8l4.5 4.5v13.9H6z"/><path d="M14 2.8v5h4.5M9 13h6M9 16h6"/></svg></span><span class="service-title">PDF ও ডকুমেন্ট টুলস</span><small>ফাইল ব্যবস্থাপনা</small><span class="card-arrow">↗</span>
+          </button>
+          <button class="service-card" data-title="আবেদনের নিয়ম ও চেকলিস্ট" data-desc="আবেদনের আগে প্রয়োজনীয় কাগজপত্রের তালিকা মিলিয়ে নিন।">
+            <span class="service-icon"><svg viewBox="0 0 24 24"><path d="M7 4h10a2 2 0 0 1 2 2v14H5V6a2 2 0 0 1 2-2z"/><path d="m8 11 1.5 1.5L12 10M14 11h2M8 16h8"/></svg></span><span class="service-title">আবেদনের নিয়ম ও চেকলিস্ট</span><small>কাগজপত্র আগে গুছিয়ে নিন</small><span class="card-arrow">↗</span>
+          </button>
+          <button class="service-card" data-title="নিবন্ধন অফিস খুঁজুন" data-desc="নিজ এলাকার নিবন্ধক কার্যালয়ের তথ্য খুঁজে পাওয়ার নির্দেশনা।">
+            <span class="service-icon"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="service-title">নিবন্ধন অফিস খুঁজুন</span><small>এলাকাভিত্তিক তথ্য</small><span class="card-arrow">↗</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="lower-grid">
+        <article class="info-card">
+          <div class="info-icon">✦</div><div><span class="eyebrow">সহজ নির্দেশনা</span><h3>আবেদনের আগে প্রস্তুতি নিন</h3><p>প্রয়োজনীয় কাগজপত্র ও তথ্যের তালিকা দেখে নিন, যাতে আবেদন করার সময় ভুল কম হয়।</p><a href="#" class="text-link" data-toast="চেকলিস্ট ফিচারটি মূল অ্যাপে যুক্ত করতে হবে।">চেকলিস্ট দেখুন <b>→</b></a></div>
+        </article>
+        <article class="notice-card">
+          <div class="notice-head"><span>ⓘ</span><b>গুরুত্বপূর্ণ ঘোষণা</b></div>
+          <p>এটি একটি বেসরকারি সহায়ক অ্যাপ। জন্ম সনদ ইস্যু বা সরকারি তথ্য যাচাইয়ের জন্য সরকারি পোর্টাল ব্যবহার করুন।</p>
+          <a href="https://bdris.gov.bd/" target="_blank" rel="noopener">সরকারি BDRIS পোর্টাল ↗</a>
+        </article>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="প্রধান নেভিগেশন">
+      <a class="active" href="#"><span>⌂</span>হোম</a><a href="#" data-toast="রেকর্ড পেজটি মূল অ্যাপের সঙ্গে যুক্ত করতে হবে।"><span>▤</span>রেকর্ড</a><a href="#" data-toast="সহায়তা পেজটি মূল অ্যাপের সঙ্গে যুক্ত করতে হবে।"><span>ⓘ</span>সহায়তা</a><a href="#" data-toast="সেটিংস পেজটি মূল অ্যাপের সঙ্গে যুক্ত করতে হবে।"><span>⚙</span>সেটিংস</a>
+    </nav>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="বন্ধ করুন">×</button><div class="modal-symbol">✦</div><span class="eyebrow">সেবা পরিচিতি</span><h2 id="modalTitle"></h2><p id="modalDesc"></p><button class="primary-btn" id="modalOk">বুঝেছি</button>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
 </html>

@@ -1,1 +1,9 @@
-{"name":"Birth Registration Assistant","short_name":"BR Assistant","description":"ব্যক্তিগত জন্ম নিবন্ধন তথ্য সংরক্ষণ সহায়ক (সরকারি অ্যাপ নয়)","start_url":"./","display":"standalone","background_color":"#ffffff","theme_color":"#047857","lang":"bn","scope":"./","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+  "name": "নাগরিক সেবা সহায়ক",
+  "short_name": "সেবা সহায়ক",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f8f6",
+  "theme_color": "#08785f",
+  "lang": "bn"
+}

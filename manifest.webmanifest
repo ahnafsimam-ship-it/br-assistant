@@ -1,10 +1,34 @@
 {
+  "id": "./",
   "name": "নাগরিক সেবা",
   "short_name": "নাগরিক সেবা",
-  "start_url": "./?v=20270102",
+  "description": "বাংলাদেশের প্রয়োজনীয় নাগরিক সেবার ধাপে ধাপে নির্দেশিকা।",
+  "start_url": "./?v=20270103",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait-primary",
   "background_color": "#f4f8f6",
   "theme_color": "#08785f",
   "lang": "bn",
-  "scope": "./"
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }

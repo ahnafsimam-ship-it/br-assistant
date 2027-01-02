@@ -1,9 +1,30 @@
 {
-  "name": "নাগরিক সেবা সহায়ক",
-  "short_name": "সেবা সহায়ক",
+  "name": "নাগরিক সেবা",
+  "short_name": "নাগরিক সেবা",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f8f6",
-  "theme_color": "#08785f",
-  "lang": "bn"
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }

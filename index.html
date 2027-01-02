@@ -6,7 +6,8 @@
 <meta name="theme-color" content="#08785f">
 <meta name="description" content="বাংলাদেশে জন্ম নিবন্ধন, জাতীয় পরিচয়পত্র ও ই-পাসপোর্ট সেবার কাগজপত্র, সরকারি ফি ও ধাপে ধাপে নির্দেশিকা।">
 <title>নাগরিক সেবা</title>
-<link rel="manifest" href="./manifest.webmanifest?v=20270103">
+<link rel="manifest" href="./manifest.webmanifest?v=20270104">\n<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=20270104">
+<link rel="apple-touch-icon" href="./icon-192.png?v=20270104">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
 :root{--bg:#f4f8f6;--surface:#fff;--ink:#172b27;--muted:#63756f;--line:#e1ebe6;--green:#08785f;--green2:#0c9b78;--mint:#e5f6ef;--gold:#d5a84f;--blue:#eaf3fb;--shadow:0 14px 38px rgba(17,72,55,.08)}
@@ -102,7 +103,7 @@ body.dark{--bg:#101b18;--surface:#172722;--ink:#e8f2ed;--muted:#a3b8ae;--line:#2
   <div class="person"><div class="avatar"><img src="./himel.jpg" alt="হিমেল"></div><div><strong>হিমেল</strong><small>সেবা সমন্বয়কারী</small><a href="tel:+8801868658215">ফোন: 01868-658215</a></div></div>
  </div>
 </section>
-<div class="footer">© নাগরিক সেবা সহায়ক · সর্বশেষ সরকারি নির্দেশনা যাচাই করে আবেদন করুন।<br>এই প্ল্যাটফর্ম সরকারি সংস্থা নয়। কোনো সরকারি সেবা/অনুমোদনের নিশ্চয়তা দেয় না।</div>
+<div class="footer">নাগরিক সেবা. Design and Developed by Ahnaf Simam.</div>
 </main>
 <nav class="bottom"><button onclick="window.scrollTo({top:0,behavior:'smooth'})"><b>⌂</b>হোম</button><button onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})"><b>▦</b>সেবাসমূহ</button><button onclick="window.print()"><b>▤</b>PDF / প্রিন্ট</button></nav>
 <script>
@@ -115,6 +116,6 @@ document.getElementById('themeBtn').onclick=()=>{document.body.classList.toggle(
 if(localStorage.getItem('citizen-theme')==='dark')document.body.classList.add('dark');
 document.getElementById('langBtn').onclick=()=>alert('English version is being prepared. সরকারি নির্দেশিকার বাংলা সংস্করণ বর্তমানে প্রদর্শিত হচ্ছে।');
 document.getElementById('search').addEventListener('input',e=>{let q=e.target.value.trim().toLowerCase();document.querySelectorAll('.service').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(q)?'':'none')});
-if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=20270103').then(reg=>reg.update()).catch(()=>{}))}
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=20270104').then(reg=>reg.update()).catch(()=>{}))}
 </script>
 </body></html>

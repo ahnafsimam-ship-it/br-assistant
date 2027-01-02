@@ -1,15 +1,23 @@
-# নাগরিক সেবা
+# জন্ম নিবন্ধন সহায়ক — Premium UI Prototype
 
-বাংলা ভাষায় নাগরিক সেবার নির্দেশিকা ও মোবাইল-ফ্রেন্ডলি ওয়েব অ্যাপ।
+এটি আপনার অ্যাপের জন্য একটি responsive UI prototype / design starter package।
 
-## GitHub Pages-এ আপডেট প্রকাশ
+## চালু করার নিয়ম
 1. ZIP ফাইলটি Extract করুন।
-2. `br-assistant-main` ফোল্ডারের ভেতরের সব ফাইল আপনার GitHub repository-এর root-এ আপলোড/replace করুন।
-3. Commit করুন। GitHub Pages deploy সম্পন্ন হলে আপনার আগের Pages URL-এই নতুন সংস্করণ দেখা যাবে।
-4. ফোনে Chrome-এ সাইটটি খুলে মেনু থেকে **Install app** বা **Add to Home screen** নির্বাচন করুন।
+2. `index.html` ফাইলটি Chrome বা অন্য আধুনিক ব্রাউজারে খুলুন।
+3. মোবাইল ও ডেস্কটপ দুই জায়গাতেই লেআউট দেখা যাবে।
 
-## লোকালি দেখা
-ZIP Extract করে `index.html` ব্রাউজারে খুলে ডিজাইন দেখা যাবে। PWA ইনস্টলেশন ও service worker-এর জন্য HTTPS-এ (যেমন GitHub Pages) চালানো প্রয়োজন।
+## এই প্যাকেজে যা আছে
+- Premium Emerald + Deep Green dark theme
+- Responsive home dashboard
+- ৮টি service card এবং detail modal
+- Demo search interaction
+- Dark / light theme toggle
+- Bottom navigation concept
+- বাংলা Hind Siliguri font assets
+- সরকারি BDRIS পোর্টালের লিংক
 
-## নোট
-এটি একটি তথ্য-সহায়ক ওয়েব অ্যাপ; সরকারি সংস্থা বা সরকারি আবেদন অনুমোদনের ব্যবস্থা নয়। সরকারি ফি ও নিয়ম পরিবর্তিত হতে পারে—আবেদনের আগে সংশ্লিষ্ট সরকারি পোর্টালে যাচাই করুন।
+## গুরুত্বপূর্ণ সীমাবদ্ধতা
+এটি একটি UI prototype, আপনার বর্তমান অ্যাপের পূর্ণ functional replacement নয়। নতুন রেকর্ড সংরক্ষণ, ডেটাবেস সার্চ, PIN lock, backup/restore, PDF processing এবং প্রকৃত সরকারি verification API এখানে সংযুক্ত করা হয়নি। এগুলো আপনার মূল অ্যাপের বিদ্যমান logic/backend-এর সঙ্গে developer-কে integrate করতে হবে।
+
+সরকারি যাচাইয়ের লিংক: https://bdris.gov.bd/

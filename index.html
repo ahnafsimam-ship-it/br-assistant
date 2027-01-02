@@ -17,15 +17,84 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop
 body.dark{--bg:#101b18;--surface:#172722;--ink:#e8f2ed;--muted:#a3b8ae;--line:#294239;--mint:#1b3b30;--blue:#1b3040;background:var(--bg)}body.dark header{background:#14231eea}body.dark .navbtn,body.dark .service,body.dark .guide,body.dark .close,body.dark .search{background:#172722;color:var(--ink)}body.dark .hero{background:linear-gradient(125deg,#1a3c30,#172722 60%,#1a3040)}body.dark .hero p{color:#c2d4cb}body.dark .pill{background:#20372f;color:#c1d8ce}body.dark .fee-table th{background:#1e3c30;color:#c9eee0}body.dark .callout{background:#1b352b}body.dark .warn{background:#3c3220}
 @media(max-width:760px){.wrap{padding:0 14px}.nav{height:66px}.brand strong{font-size:17px}.logo{width:42px;height:42px}.hero{padding:24px 20px;margin-top:17px;border-radius:22px}.hero p{font-size:16px}.grid{grid-template-columns:1fr;gap:11px}.service{padding:16px;display:grid;grid-template-columns:48px 1fr;column-gap:13px;align-items:center}.service .ico{grid-row:span 2;margin:0}.service .birth-icon{background:#e8f3ff;color:#245f9b}.service .birth-icon svg{display:block;max-width:100%}.service h3{font-size:19px}.service .meta{grid-column:2;min-width:0;width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px}.service .pill{white-space:nowrap;max-width:100%}.guide{padding:17px;border-radius:19px}.guide-top h2{font-size:22px}.fee-table{font-size:12px}.fee-table th,.fee-table td{padding:7px}.people{grid-template-columns:1fr}.section-head h2{font-size:22px}.bottom{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:15;background:#fff;border-top:1px solid var(--line);justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px #1234}.bottom button{background:none;border:0;color:var(--muted);font-size:12px;display:grid;justify-items:center;gap:1px}.bottom b{font-size:20px;color:var(--green)}body{padding-bottom:72px}body.dark .bottom{background:#14231e}}
 @media print{header,.hero-actions,.bottom,.close,.support,.notice,.search,.links{display:none!important}.guide{display:block!important;box-shadow:none;border:0}.wrap{max-width:none;padding:0}.guide{page-break-after:always}.service{display:none}.fee-table{font-size:11px}}
+
+.brand-copy{min-width:0;display:flex;flex-direction:column;gap:2px}
+.brand-copy strong{display:block;color:var(--green);font-size:20px;line-height:1.15}
+.brand-copy small{display:block;color:#111;font-size:11px;font-weight:600;line-height:1.25;white-space:nowrap}
+.logo{width:62px;height:54px;flex-shrink:0;background:#fff;border-radius:12px;display:grid;place-items:center;overflow:hidden}
+.logo img{width:100%;height:100%;object-fit:contain}
+.intro-copy{background:#ffffffc9;border:1px solid #cce9dc;border-radius:20px;padding:20px 22px;margin:0 0 24px;color:#243b34;font-size:15px;line-height:1.65}
+.intro-copy .intro-lead{font-size:16px;font-weight:600;margin:0 0 14px;color:#183d31}
+.intro-copy h2{font-size:20px;margin:16px 0 7px;color:#08785f}
+.intro-copy h3{font-size:16px;margin:12px 0 4px;color:#174d3e}
+.intro-copy ul{margin:3px 0 9px;padding-left:22px}
+.intro-copy li{padding:1px 0}
+.intro-copy .intro-callout{font-size:18px;font-weight:700;color:#08785f;margin:15px 0 5px}
+.intro-copy .intro-end{margin:0;font-weight:600}
+.footer{padding:24px 12px 40px;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:760px){
+ .brand{gap:8px}
+ .logo{width:48px;height:48px;border-radius:10px}
+ .brand-copy strong{font-size:16px}
+ .brand-copy small{font-size:9px;letter-spacing:-.2px}
+ .intro-copy{padding:15px 14px;margin-bottom:18px;font-size:14px;line-height:1.58}
+ .intro-copy .intro-lead{font-size:14px}
+ .intro-copy h2{font-size:18px}
+ .intro-copy h3{font-size:15px}
+ .intro-copy .intro-callout{font-size:17px}
+}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
- <div class="brand"><div class="logo"><img src="./logo.png" alt="নাগরিক সেবা লোগো"></div><div><strong>নাগরিক সেবা</strong></div></div>
+ <div class="brand">
+  <div class="logo"><img src="./logo.png?v=20270105" alt="নাগরিক সেবা নতুন লোগো"></div>
+  <div class="brand-copy"><strong>নাগরিক সেবা</strong><small>জন্ম নিবন্ধন, জাতীয় পরিচয়পত্র, পাসপোর্ট</small></div>
+ </div>
  <button class="navbtn" id="langBtn" aria-label="ভাষা পরিবর্তন">EN</button><button class="navbtn" id="themeBtn" aria-label="থিম পরিবর্তন">☾</button><button class="navbtn" id="homeBtn" aria-label="হোম">⌂</button>
 </div></header>
 <main class="wrap">
 <section class="hero">
+ <div class="intro-copy">
+  <p class="intro-lead">আপনার প্রয়োজনীয় গুরুত্বপূর্ণ নাগরিক সেবাগুলো এখন আরও সহজ ও ঝামেলামুক্ত। আমরা জন্ম নিবন্ধন, জাতীয় পরিচয়পত্র (NID) এবং পাসপোর্ট সংক্রান্ত বিভিন্ন অনলাইন আবেদন ও প্রয়োজনীয় কার্যক্রমে আন্তরিকতার সঙ্গে সহযোগিতা প্রদান করি।</p>
+  <h2>আমাদের সেবাসমূহ</h2>
+  <h3>১. জন্ম নিবন্ধন সংক্রান্ত সেবা</h3>
+  <ul>
+   <li>নতুন জন্ম নিবন্ধনের অনলাইন আবেদন।</li>
+   <li>জন্ম নিবন্ধনের তথ্য সংশোধন।</li>
+   <li>জন্ম নিবন্ধন সনদ পুনর্মুদ্রণ ও ডাউনলোড।</li>
+   <li>জন্ম নিবন্ধন যাচাই সংক্রান্ত সহযোগিতা।</li>
+   <li>জন্ম নিবন্ধনের প্রয়োজনীয় তথ্য হালনাগাদে সহযোগিতা।</li>
+  </ul>
+  <h3>২. জাতীয় পরিচয়পত্র (NID) সংক্রান্ত সেবা</h3>
+  <ul>
+   <li>নতুন ভোটার নিবন্ধনের আবেদন।</li>
+   <li>জাতীয় পরিচয়পত্রের তথ্য সংশোধন।</li>
+   <li>হারানো বা নষ্ট হওয়া NID পুনরায় সংগ্রহের আবেদন।</li>
+   <li>NID কার্ড ডাউনলোড ও অনলাইন কপি সংগ্রহ।</li>
+   <li>ভোটার তথ্য ও পরিচয়পত্র যাচাই সংক্রান্ত সহযোগিতা।</li>
+  </ul>
+  <h3>৩. পাসপোর্ট সংক্রান্ত সেবা</h3>
+  <ul>
+   <li>নতুন ই-পাসপোর্টের অনলাইন আবেদন।</li>
+   <li>পাসপোর্ট নবায়নের আবেদন।</li>
+   <li>পাসপোর্টের তথ্য সংশোধন সংক্রান্ত সহযোগিতা।</li>
+   <li>পাসপোর্ট ফি জমা ও অনলাইন পেমেন্টে সহযোগিতা।</li>
+   <li>পাসপোর্ট আবেদন ফরম পূরণ ও প্রয়োজনীয় কাগজপত্র প্রস্তুতকরণ।</li>
+   <li>আবেদন ও পাসপোর্টের অগ্রগতি যাচাই।</li>
+  </ul>
+  <h2>কেন আমাদের সেবা গ্রহণ করবেন?</h2>
+  <ul>
+   <li>অভিজ্ঞতার সঙ্গে অনলাইন আবেদন সম্পন্ন করতে সহযোগিতা।</li>
+   <li>নির্ভুলভাবে আবেদন ফরম পূরণে সহায়তা।</li>
+   <li>প্রয়োজনীয় কাগজপত্র ও নিয়মাবলি সম্পর্কে পরামর্শ।</li>
+   <li>দ্রুত, আন্তরিক ও দায়িত্বশীল সেবা।</li>
+   <li>সাশ্রয়ী খরচে নির্ভরযোগ্য অনলাইন সহযোগিতা।</li>
+  </ul>
+  <p class="intro-callout">আপনার প্রয়োজন, আমাদের দায়িত্ব।</p>
+  <p class="intro-end">জন্ম নিবন্ধন, জাতীয় পরিচয়পত্র কিংবা পাসপোর্ট— যেকোনো অনলাইন সেবার প্রয়োজনে আজই আমাদের সঙ্গে যোগাযোগ করুন। আমরা আছি আপনার পাশে।</p>
+ </div>
  <span class="eyebrow">● নির্ভরযোগ্য তথ্য · ধাপে ধাপে সহায়তা</span>
  <h1>প্রয়োজনীয় নাগরিক সেবা,<br><em>এখন আরও সহজে বুঝুন</em></h1>
  <p>জন্ম নিবন্ধন, জাতীয় পরিচয়পত্র ও ই-পাসপোর্ট—কী কাগজ লাগবে, সরকারি ফি কত এবং কীভাবে আবেদন করবেন, সব এক জায়গায়।</p>
@@ -116,6 +185,6 @@ document.getElementById('themeBtn').onclick=()=>{document.body.classList.toggle(
 if(localStorage.getItem('citizen-theme')==='dark')document.body.classList.add('dark');
 document.getElementById('langBtn').onclick=()=>alert('English version is being prepared. সরকারি নির্দেশিকার বাংলা সংস্করণ বর্তমানে প্রদর্শিত হচ্ছে।');
 document.getElementById('search').addEventListener('input',e=>{let q=e.target.value.trim().toLowerCase();document.querySelectorAll('.service').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(q)?'':'none')});
-if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=20270104').then(reg=>reg.update()).catch(()=>{}))}
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=20270105').then(reg=>reg.update()).catch(()=>{}))}
 </script>
 </body></html>
